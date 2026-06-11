@@ -48,7 +48,7 @@ export default async function SettingsPage() {
             <input
               id="email"
               type="email"
-              defaultValue={user.email}
+              defaultValue={user.email ?? ""}
               readOnly
               className="w-full px-4 py-3 text-sm rounded-xl bg-[var(--color-bg-tertiary)] border border-[var(--color-border-default)] text-[var(--color-text-muted)] opacity-70 cursor-not-allowed"
             />

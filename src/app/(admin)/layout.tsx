@@ -20,7 +20,7 @@ const sidebarLinks = [
   { name: "User Accounts", href: "/admin/users", icon: Users },
   { name: "Portfolio & Frontpage", href: "/admin/portfolio", icon: FolderOpen },
   { name: "System Settings", href: "/admin/settings", icon: Settings },
-];
+] as const;
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();

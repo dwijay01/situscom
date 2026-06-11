@@ -26,7 +26,7 @@ export default async function DashboardLayout({
     { name: "Downloads", href: "/dashboard/downloads", icon: Download },
     { name: "Purchases", href: "/dashboard/purchases", icon: Receipt },
     { name: "Settings", href: "/dashboard/settings", icon: Settings },
-  ];
+  ] as const;
 
   return (
     <div className="min-h-screen bg-[var(--color-bg-primary)] pt-16">

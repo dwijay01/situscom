@@ -92,7 +92,7 @@ export function Footer() {
               ].map((service) => (
                 <li key={service}>
                   <Link
-                    href="/services"
+                    href={"/services" as any}
                     className="text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-brand-green)] transition-colors duration-200"
                   >
                     {service}
@@ -130,10 +130,10 @@ export function Footer() {
             &copy; {currentYear} {siteConfig.name}. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
-            <Link href="/privacy" className="text-xs text-[var(--color-text-muted)] hover:text-[var(--color-text-secondary)] transition-colors">
+            <Link href={"/privacy" as any} className="text-xs text-[var(--color-text-muted)] hover:text-[var(--color-text-secondary)] transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="text-xs text-[var(--color-text-muted)] hover:text-[var(--color-text-secondary)] transition-colors">
+            <Link href={"/terms" as any} className="text-xs text-[var(--color-text-muted)] hover:text-[var(--color-text-secondary)] transition-colors">
               Terms of Service
             </Link>
           </div>
